@@ -1,0 +1,132 @@
+@font-face {
+    font-family: Happy Monkey;
+    src: url(https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap);
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Happy Monkey, sans-serif;
+    align-items: center;
+}
+.lab-equipment{
+    margin: 25px auto 0;
+    border-width: 4px;
+    border-style: solid;
+    border-image: linear-gradient(to right, #ff0000, #0000ff) 1;
+    height: 250px;
+    width: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start ;
+    align-items: center;
+}
+.img {
+    border: 2px solid #000;
+    width: 50px;
+    height: 50px;
+}
+.first{
+    background-image: linear-gradient(to right, #dd0000, #ff9100);
+}
+.second{
+    background-image: linear-gradient(to right, #008516, #48ff00);
+}
+.third{
+    background-image: linear-gradient(to right, #0021dd, #0059ff);
+}
+
+.container{
+    min-height: 300px;
+    border-bottom: 2px solid black ;
+    font-size: 25px;
+    background-color: #a2d2ff;
+    background: linear-gradient(to bottom, #a2d2ff 0%, #a2d2ff 30%, #EFB0C9 100%);
+    color: #fff;
+    padding: 25px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+.wrapper{
+    width: 75%;
+}
+h1, h2, h3, h4{
+    text-shadow: 0px 0px 1px #000;
+}
+.heading>h1>img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    vertical-align: middle
+}
+#hero-img>img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 12px solid #EFB0C9;
+}
+#date-birth,
+#years{
+    display: flex;
+    flex-direction: column;
+    background-color: #EFB0C9 ;
+    border-radius: 5px;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 2.5px 15px;
+}
+#years{
+    margin-top: 15px;
+}
+.gift-container{
+    margin: 25px auto;
+}
+.gift-present{
+    width: 450px;
+    height: 450px;
+    border: 8px solid #fff;
+    border-radius: 5px;
+    margin: 15px auto;
+    background-image: url(../assets/gift-cover.jpg);
+    background-size: cover;
+    transition: 0.2s;
+    text-align: center;
+}
+.gift-present:hover{
+    background-image: url(../assets/happy.gif);
+    background-size: cover;
+    transition: 0.2s;
+}
+.second:hover{
+    background-image: url('../assets/badass.gif');
+    background-size: cover;
+    transition: 0.2s;
+}
+.third:hover{
+    background-image: url('../assets/hot.gif');
+    background-size: cover;
+    transition: 0.2s;
+}
+#gift-present-last{
+    height: 250px;
+}
+#gift-present-last:hover{
+    background-image: url('../assets/cheers.gif');
+}
+.gift-container footer{
+    margin: 55px auto 20px;
+    font-style: italic;
+    text-shadow: 0px 0px 2px #000;
+}
+.gift-container footer a{
+    color: #fff;
+}
+.uppercase{
+    text-transform: uppercase;
+}
+
+
+
+
+
